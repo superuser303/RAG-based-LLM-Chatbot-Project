@@ -1,0 +1,6 @@
+gradio 
+huggingface-hub 
+sentence-transformers 
+pypdf
+requests 
+numpy 
