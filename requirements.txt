@@ -1,6 +1,7 @@
-gradio 
-huggingface-hub 
-sentence-transformers 
+gradio
+huggingface-hub
+sentence-transformers
 pypdf
-requests 
-numpy 
+requests
+numpy
+rank-bm25
